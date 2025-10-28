@@ -1,0 +1,14 @@
+C:\Users\student\source\repos\ConsoleApp47\ConsoleApp47\bin\Debug\net8.0\ConsoleApp47.exe
+C:\Users\student\source\repos\ConsoleApp47\ConsoleApp47\bin\Debug\net8.0\ConsoleApp47.deps.json
+C:\Users\student\source\repos\ConsoleApp47\ConsoleApp47\bin\Debug\net8.0\ConsoleApp47.runtimeconfig.json
+C:\Users\student\source\repos\ConsoleApp47\ConsoleApp47\bin\Debug\net8.0\ConsoleApp47.dll
+C:\Users\student\source\repos\ConsoleApp47\ConsoleApp47\bin\Debug\net8.0\ConsoleApp47.pdb
+C:\Users\student\source\repos\ConsoleApp47\ConsoleApp47\obj\Debug\net8.0\ConsoleApp47.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\source\repos\ConsoleApp47\ConsoleApp47\obj\Debug\net8.0\ConsoleApp47.AssemblyInfoInputs.cache
+C:\Users\student\source\repos\ConsoleApp47\ConsoleApp47\obj\Debug\net8.0\ConsoleApp47.AssemblyInfo.cs
+C:\Users\student\source\repos\ConsoleApp47\ConsoleApp47\obj\Debug\net8.0\ConsoleApp47.csproj.CoreCompileInputs.cache
+C:\Users\student\source\repos\ConsoleApp47\ConsoleApp47\obj\Debug\net8.0\ConsoleApp47.dll
+C:\Users\student\source\repos\ConsoleApp47\ConsoleApp47\obj\Debug\net8.0\refint\ConsoleApp47.dll
+C:\Users\student\source\repos\ConsoleApp47\ConsoleApp47\obj\Debug\net8.0\ConsoleApp47.pdb
+C:\Users\student\source\repos\ConsoleApp47\ConsoleApp47\obj\Debug\net8.0\ConsoleApp47.genruntimeconfig.cache
+C:\Users\student\source\repos\ConsoleApp47\ConsoleApp47\obj\Debug\net8.0\ref\ConsoleApp47.dll
